@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "Bash(git config:*)",
+      "Skill(sp.specify)",
+      "Bash(git fetch:*)",
+      "Bash(ls:*)",
+      "Bash(powershell.exe -ExecutionPolicy Bypass -File .specify/scripts/powershell/create-new-feature.ps1 -Json -Number 1 -ShortName \"todo-console-app\" -FeatureDescription \"Phase I Todo In-Memory Python Console App - Basic todo list management with add, list, complete, and delete operations. Console-based, in-memory storage only, Python 3.13+ standard library only.\")",
+      "Bash(powershell.exe -ExecutionPolicy Bypass -File .specify/scripts/powershell/check-prerequisites.ps1 -Json -RequireTasks -IncludeTasks)",
+      "Bash(git rev-parse:*)",
+      "Bash(python -m py_compile:*)",
+      "Bash(python -m src.main:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
